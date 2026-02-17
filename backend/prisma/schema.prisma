@@ -1,0 +1,21 @@
+datasource db {
+  provider = "sqlite"
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model Game {
+  id         String   @id @default(cuid())
+  playerName String
+  score      Int
+  lines      Int
+  level      Int
+  durationMs Int
+  createdAt  DateTime @default(now())
+
+  @@index([playerName])
+  @@index([score])
+  @@index([createdAt])
+}

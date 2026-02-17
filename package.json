@@ -1,0 +1,13 @@
+{
+  "name": "tetris-arena",
+  "private": true,
+  "scripts": {
+    "postinstall": "npm install --prefix backend && npm install --prefix frontend",
+    "dev": "concurrently \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
+    "setup": "npm run prisma:deploy --prefix backend && npm run prisma:generate --prefix backend",
+    "db:reset": "npm run prisma:migrate --prefix backend"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

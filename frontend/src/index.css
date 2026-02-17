@@ -1,0 +1,81 @@
+/* RESET GLOBAL */
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* BASE */
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color: #f3f4f6;
+  background-color: #111827; /* fond sombre uniforme */
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  min-height: 100vh;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* LINKS */
+a {
+  font-weight: 500;
+  color: #6366f1;
+  text-decoration: none;
+}
+
+a:hover {
+  opacity: 0.8;
+}
+
+/* BUTTON RESET PROPRE */
+button {
+  border-radius: 6px;
+  border: none;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+button:focus {
+  outline: none;
+}
+
+/* INPUT RESET */
+input {
+  font-family: inherit;
+  outline: none;
+}
+
+/* TITRES */
+h1, h2, h3 {
+  margin: 0;
+}
+@keyframes lineFlash {
+  0% { filter: brightness(1); }
+  50% { filter: brightness(2.8); }
+  100% { filter: brightness(1); }
+}
+
+.line-flash {
+  animation: lineFlash 160ms ease-in-out 2;
+}
